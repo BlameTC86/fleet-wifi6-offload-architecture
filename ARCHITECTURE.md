@@ -40,9 +40,9 @@ Open Area (11 vehicles)
 
 ### VLAN Segmentation
 ```
-VLAN 100: Management (10.10.10.0/24)
-VLAN 200: Vehicle Offload (10.10.200.0/23) - 510 addresses
-VLAN 300: Storage Network (10.10.30.0/24)
+VLAN 100: Management (192.168.100.0/24)
+VLAN 200: Vehicle Offload (192.168.200.0/23) - 510 addresses
+VLAN 300: Storage Network (192.168.30.0/24)
 ```
 
 ## Storage Architecture
