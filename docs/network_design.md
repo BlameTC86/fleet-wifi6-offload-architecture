@@ -21,10 +21,10 @@ Transport Vehicles
 ```
 VLAN ID   Purpose           Network          Gateway
 -------   -------           -------          -------
-100       Management        10.10.10.0/24    10.10.10.1
-200       Vehicle Offload   10.10.200.0/23   10.10.200.1
-300       Storage           10.10.30.0/24     10.10.30.1
-400       Guest             10.10.40.0/24    10.10.40.1
+100       Management        192.168.100.0/24    192.168.100.1
+200       Vehicle Offload   192.168.200.0/23   192.168.200.1
+300       Storage           192.168.30.0/24     192.168.30.1
+400       Guest             192.168.40.0/24    192.168.40.1
 ```
 
 ### Wireless Network
